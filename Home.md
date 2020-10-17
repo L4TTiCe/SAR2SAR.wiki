@@ -12,6 +12,8 @@ Before we Dive in to explain how this model works, we first need to consider the
 
 If the data is going to be a GDAL Image, you will have to dump the image as a NumPy array and will be handled by the Notebook called '00_GDAL.ipynb'.
 
+1. [**Preprocessing**](https://github.com/L4TTiCe/SAR2SAR/wiki/Preprocessing): The first step would be to preprocess your data, into a NumPy array so that the model can accept that data. Make sure to take a look at [Preprocessing Wiki Page](https://github.com/L4TTiCe/SAR2SAR/wiki/Preprocessing) to choose how to proceed with this step, according to the type of input you wish to operate on.
+
 
 ## Resources
 - [Paper (ArXiv)](https://arxiv.org/abs/2006.15037)
