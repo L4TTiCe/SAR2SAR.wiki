@@ -1,4 +1,3 @@
-# Preprocessing
 In this part of the Wiki, the various files that work on the preprocessing steps of the model are to be expanded upon.
 
 By the end of this step, we would have generated workable inputs for the model, in the form of NumPy array representation of the SAR Image.
