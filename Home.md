@@ -14,6 +14,8 @@ If the data is going to be a GDAL Image, you will have to dump the image as a Nu
 
 1. [**Preprocessing**](https://github.com/L4TTiCe/SAR2SAR/wiki/Preprocessing): The first step would be to preprocess your data, into a NumPy array so that the model can accept that data. Make sure to take a look at [Preprocessing Wiki Page](https://github.com/L4TTiCe/SAR2SAR/wiki/Preprocessing) to choose how to proceed with this step, according to the type of input you wish to operate on.
 
+2. [**Processing**](https://github.com/L4TTiCe/SAR2SAR/wiki/Processing): Now that we have data in a usable NumPy representation, we give the NumPy representation of the SAR Image as the model's input for despeckling. Make sure to take a look at [Processing Wiki Page](https://github.com/L4TTiCe/SAR2SAR/wiki/Processing) to choose how to proceed with this step and more information on the expected parameters.
+
 
 ## Resources
 - [Paper (ArXiv)](https://arxiv.org/abs/2006.15037)
