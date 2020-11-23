@@ -3,6 +3,7 @@ This page deals with computing relevant metrics for the source and processed ima
 ### Files discussed on this page
 1. [metrics.py](https://github.com/L4TTiCe/SAR2SAR/blob/master/metrics.py)
 2. [04_Metrics.ipynb](https://github.com/L4TTiCe/SAR2SAR/blob/master/04_Metrics.ipynb)
+3. [b04_metrics.bat](https://github.com/L4TTiCe/SAR2SAR/blob/master/b04_metrics.bat)
 
 ### Metrics Used
 
@@ -35,5 +36,24 @@ SSI and ENL are not useful quality metrics if the filter overestimates the mean 
     <img width="800" height="50" src="https://github.com/L4TTiCe/SAR2SAR/blob/master/docs/metrics/smpi_exp.png" alt="SMPI Formula Explanation">
 </p>
 
+## metrics.py
+This file computes and displays various metrics between the filtered and the original image.
 
+* **noisy_dir**: Path to the directory with noisy images (unprocessed, original) (Default Value: '_output/noisy_')
+* **filtered_dir**: Path to where the processed images are located. (Default Value: '_output/denoised_')
+* **ext**: The extension of the image to be considered (Default Value: '_png_')
+
+Currently supports 
+1. **SSI** (Speckle Suppression Index)
+2. **ENL** (Equivalent Number of Looks)
+3. **SMPI** (Speckle Suppression and Mean Preservation Index)
+4. **SSIM** (Structural Similarity Index Measure)
+5. **PSNR** (Peak Signal-to-Noise Ratio)
+
+The metrics computed are directly outputted to the console.
+
+## Scripts
+This [batch file](https://github.com/L4TTiCe/SAR2SAR/blob/master/b04_metrics.bat) calls the '[metrics.py](https://github.com/L4TTiCe/SAR2SAR/blob/master/metrics.py)' file with the parameters ' --noisy-dir="%cd%\output\noisy" --filtered-dir="%cd%\output\denoised" --img-ext="png"'
+
+> Note: To ensure the proper working of scripts and batch files, ensure that the project structure is maintained, as the scripts and batch files make a lot of assumptions on where the required files are located and tend to use the 'default' values. In this case, it is assumed that the noisy Images and the filtered images have the 'png' extension, and are located at 'output\noisy' and 'output\denoised' respectively.
 
